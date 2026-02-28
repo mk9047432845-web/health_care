@@ -1,0 +1,39 @@
+<body>
+
+    <div class="page">
+        <div class="container animate__animated animate__fadeIn">
+            <h2 class="animate__animated animate__pulse animate__infinite" id="tec">
+                Health & Wellbeing Tracker
+            </h2>
+
+            <div class="form-group">
+                <label for="mood" id="tec">How are you feeling today?</label>
+                <select id="mood">
+                    <option value="happy">Happy</option>
+                    <option value="stressed">Stressed</option>
+                    <option value="anxious">Anxious</option>
+                    <option value="tired">Tired</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label id="tec" for="heartRate">Heart Rate (bpm):</label>
+                <input type="text" id="heartRate" placeholder="Enter BPM">
+            </div>
+
+            <div class="form-group">
+                <label id="tec" for="bp">Blood Pressure:</label>
+                <input type="text" id="bp" placeholder="e.g., 120/80">
+            </div>
+
+            <button onclick="analyzeHealth()" class="animate__animated animate__pulse animate__delay-2s">
+                Check Health
+            </button>
+
+            <div id="result" class="result-container" style="display: none;">
+                ...
+            </div>
+        </div>
+    </div>
+
+</body>
